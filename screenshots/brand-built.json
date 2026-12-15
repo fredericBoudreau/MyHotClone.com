@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 352,
+      "bodyTextHash": "f56a0b1f93e98fffd2421ffdf8c7280386caeb3543e5edaadce33ec4f65ce9ce",
+      "bodyTextPrefix": "Messages All Unread M Maya 5:23 PM Door's unlocked. Don't be lat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/brand-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 287,
+      "bodyTextHash": "27216695f831a0e093f482ec32969a2c75b91a39a44b8045b4240be546bf357c",
+      "bodyTextPrefix": "Messages All Unread M Maya 5:23 PM Door's unlocked. Don't be lat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/brand-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/brand-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 354,
+      "bodyTextHash": "8f6c218e76fdd1cd9cbb68064246a33afaa211f312b4a683101d518a90f28ab4",
+      "bodyTextPrefix": "K Messages All Unread M Maya 5:23 PM Door's unlocked. Don't be l",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/rail-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 289,
+      "bodyTextHash": "6a0bfc2dd0adea4f87f03462613dcbbf7776d2aed34198183cdf05a3a10a0a55",
+      "bodyTextPrefix": "K Messages All Unread M Maya 5:23 PM Door's unlocked. Don't be l",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/rail-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/rail-preview.json"
+}

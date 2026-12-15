@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 164,
+      "bodyTextHash": "49c21445b2f46f460a32792b7517f1fb01a5fd6af3d96e085ffd5935e8a1a18c",
+      "bodyTextPrefix": "Log in Log in Need an account? Sign up Continue with Google Home",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home-signup.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 164,
+      "bodyTextHash": "49c21445b2f46f460a32792b7517f1fb01a5fd6af3d96e085ffd5935e8a1a18c",
+      "bodyTextPrefix": "Log in Log in Need an account? Sign up Continue with Google Home",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home-signup-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/home-signup.json"
+}

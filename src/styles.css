@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: #f2f2f7;
+  --color-surface: #f2f2f7;
+  --color-ink: #111114;
+  --color-muted: #8a8a93;
+  --color-line: #e0e0e6;
+  --color-accent: #FFC000;
+  --color-sun: #f9c708;
+  --color-accent-ink: #ffffff;
+  --color-bubble: #e6e6eb;
+  --color-online: #30b35a;
+  --color-chat: #f2f2f7;
+  --radius-bubble: 1.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    overscroll-behavior: none;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    scrollbar-width: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+html[data-app="orange"] {
+  --color-accent: #FFC000;
+  --color-sun: #f9c708;
+}
+
+html[data-app="red"] {
+  --color-accent: #e11d2e;
+  --color-sun: #ff6a3d;
+}
+
+html[data-app="blue"] {
+  --color-accent: #2563eb;
+  --color-sun: #38bdf8;
+}
+
+html[data-app="green"] {
+  --color-accent: #16a34a;
+  --color-sun: #4ade80;
+}
+
+.k-feed-back {
+  background: #f0f0f4;
+}
+
+html.dark .k-feed-back {
+  background: #0a0a0c;
+}
+
+.k-brand {
+  background-image: linear-gradient(180deg, var(--color-accent), var(--color-sun));
+  color: #111114;
+}
+
+html.dark {
+  --color-canvas: #0c0c0e;
+  --color-surface: #0c0c0e;
+  --color-ink: #f5f5f7;
+  --color-muted: #9a9aa0;
+  --color-line: #3a3a40;
+  --color-bubble: #1a1a1c;
+  --color-chat: #0c0c0e;
+  color-scheme: dark;
+}
+
+.k-side-nav {
+  display: none !important;
+}
+
+.k-tabbar {
+  display: flex;
+}
+
+.k-tabbar[hidden] {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .k-side-nav {
+    display: flex !important;
+  }
+
+  .k-tabbar {
+    display: none !important;
+  }
+}
+
+/* Home Screen web app only. Safari stays as it is. */
+@media (display-mode: standalone) {
+  .k-app {
+    position: fixed;
+    inset: 0;
+    height: auto !important;
+  }
+
+  .k-tabbar {
+    height: auto !important;
+    padding-top: 0.55rem;
+    padding-bottom: max(0.7rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .k-dot,
+  .k-like,
+  .k-ask,
+  .k-msg,
+  .k-premium,
+  .k-premium::after {
+    animation: none !important;
+  }
+}
+
+.k-app img,
+.k-app video {
+  -webkit-user-drag: none;
+  user-drag: none;
+  pointer-events: none;
+}
+.k-app {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.k-note {
+  animation: k-note-in 180ms ease-out;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(8px); }
+}
+
+@keyframes k-bounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  40% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.k-dot {
+  animation: k-bounce 1.05s infinite ease-in-out;
+}
+
+.k-like {
+  animation: k-like 280ms ease-out;
+}
+
+@keyframes k-like {
+  0% {
+    transform: scale(0.82);
+  }
+  45% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.k-dot-2 {
+  animation-delay: 0.15s;
+}
+
+.k-dot-3 {
+  animation-delay: 0.3s;
+}
+
+@keyframes k-ask-pulse {
+  0%, 100% { border-color: rgba(255, 192, 0, 0.35); box-shadow: inset 0 0 0 1px rgba(255, 192, 0, 0.28); }
+  50% { border-color: #FFC000; box-shadow: inset 0 0 0 1px rgba(255, 192, 0, 0.95); }
+}
+
+.k-ask {
+  animation: k-ask-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes k-msg-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.k-msg {
+  animation: k-msg-in 280ms ease-out;
+}
+
+.k-premium {
+  background: linear-gradient(180deg, #ffe07a 0%, #ffc000 46%, #e8a800 100%);
+}
+
+.k-premium::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 42%, rgba(255, 255, 255, 0.72) 50%, transparent 58%);
+  transform: translateX(-140%);
+  animation: k-premium-sweep 1.7s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes k-premium-sweep {
+  0% {
+    transform: translateX(-140%);
+  }
+  48% {
+    transform: translateX(140%);
+  }
+  100% {
+    transform: translateX(140%);
+  }
+}

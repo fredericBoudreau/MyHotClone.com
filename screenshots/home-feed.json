@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 104,
+      "bodyTextHash": "29196d39d2da9507457a7894736639615620ed0d2a23832d6ed0d3345e4ec99a",
+      "bodyTextPrefix": "Home SUBSCRIPTIONS No one here yet. No posts yet Posts from peop",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home-feed.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 104,
+      "bodyTextHash": "29196d39d2da9507457a7894736639615620ed0d2a23832d6ed0d3345e4ec99a",
+      "bodyTextPrefix": "Home SUBSCRIPTIONS No one here yet. No posts yet Posts from peop",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home-feed-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/home-feed.json"
+}

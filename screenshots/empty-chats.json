@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 106,
+      "bodyTextHash": "5e2f867b4890a1e4789e395037b20005b85e53e146751b945aa6e94db4e92f00",
+      "bodyTextPrefix": "Messages All Unread No conversations yet. Kupidz Pick a chat, or",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/empty-chats.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 41,
+      "bodyTextHash": "8039f71eb81a1d55f37f31cc7a148f1d808a3fb3c40781e72c769c8ef9ffe0f7",
+      "bodyTextPrefix": "Messages All Unread No conversations yet.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/empty-chats-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/empty-chats.json"
+}

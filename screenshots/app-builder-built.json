@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 350,
+      "bodyTextHash": "476c600d936feb13b8ba8a88488959f968d5401f47e98bd7df81d6eb6aa73ee9",
+      "bodyTextPrefix": "Kupidz All Unread M Maya 5:23 PM Door's unlocked. Don't be late.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kupidz",
+      "hasCanvas": false,
+      "bodyTextLen": 285,
+      "bodyTextHash": "3c620a8881e732b207abb48a4683a19bac00ef47aa2a747db0fbed484384741c",
+      "bodyTextPrefix": "Kupidz All Unread M Maya 5:23 PM Door's unlocked. Don't be late.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
